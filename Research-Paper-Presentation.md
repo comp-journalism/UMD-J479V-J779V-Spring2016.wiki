@@ -12,6 +12,9 @@ Be sure to cover the following points:
 - What aspects of the paper are worth debating? What questions can you pose to the class to develop a conversation about the paper? 
 
 **Papers**
+
+
+**Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - March 7th
 - March 28th
 - April 11th (slot 1)
@@ -19,5 +22,3 @@ Be sure to cover the following points:
 - April 11th (slot 3)
 - April 18th
 - April 25th
-
-**Open Dates (sign up here by clicking "edit" in the upper right corner)**  
