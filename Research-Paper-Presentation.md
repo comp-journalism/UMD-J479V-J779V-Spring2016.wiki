@@ -11,7 +11,7 @@ Be sure to cover the following points:
 - What did the paper contribute, what new insights or ideas did it introduce that caught your eye or surprised you? 
 - What aspects of the paper are worth debating? What questions can you pose to the class to develop a conversation about the paper? 
 
-** Papers **
+**Papers**
 - March 7th
 - March 28th
 - April 11th (slot 1)
