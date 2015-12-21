@@ -22,6 +22,7 @@ Be sure to cover the following points:
 - S. Savage, A. Monroy-Hernandez, and T. Hollerer. Botivist: Calling Volunteers to Action using Online Bots. Proc. CSCW. 2016. [PDF](http://research.microsoft.com/pubs/256068/Botivist_CSCW_2016.pdf)
 - J. Cheng, C. Danescu-Niculescu-Mizil, J. Leskovec. Antisocial Behavior in Online Discussion Communities. Proc. ICWSM 2015. [PDF](https://files.clr3.com/papers/2015_trolls.pdf)
 - M. Broussard. Artificial Intelligence for Investigative Reporting: Using an Expert System to Enhance Journalists’ Ability to Discover Original Public Affairs Stories. Digital Journalism. 2014. [Article](http://www.tandfonline.com/doi/abs/10.1080/21670811.2014.985497#.Vngnf-ODFBc)
+- N. Hassan, C. Li, and M. Tremayne. Detecting Check-worthy Factual Claims in Presidential Debates. Proc. International on Conference on Information and Knowledge Management (CIKM). 2015. [PDF](http://ranger.uta.edu/~cli/pubs/2015/claimbuster-cikm15-hassan.pdf)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - March 7th
