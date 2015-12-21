@@ -12,7 +12,12 @@ Be sure to cover the following points:
 - What aspects of the paper are worth debating? What questions can you pose to the class to develop a conversation about the paper? 
 
 **Papers**
-
+- Jacob Ørmen. Googling the news: Opportunities and challenges in studying news events through Google Search. Digital Journalism. [Article](http://www.tandfonline.com/doi/full/10.1080/21670811.2015.1093272)
+- C. Klimar-Silver et al. Location, Location, Location: The Impact of Geolocation on Web Search Personalization. Proc.  Internet Measurement Conference (IMC). 2015. [PDF](http://www.ccs.neu.edu/home/amislove/publications/Geolocation-IMC.pdf)
+- H. Kwak, et al. What is Twitter, a social network or a news media?. Proc. conference on World wide web (WWW). 2010. [PDF](http://www.eecs.wsu.edu/~assefaw/CptS580-06/papers/2010-www-twitter.pdf)
+- A. Arif, et al. How Information Snowballs: Exploring the Role of Exposure in Online Rumor Propagation. Proc. Conference on Computer Supported Cooperative Work and Social Media (CSCW). 2016. [PDF](http://faculty.washington.edu/kstarbi/Arif_CSCW2016_Snowballs.pdf)
+- C. Castillo, Marcelo Mendoza, and Barbara Poblete. 2011. Information credibility on twitter. Proc. conference on World wide web (WWW). 2011. [PDF](http://ra.ethz.ch/CDstore/www2011/proceedings/p675.pdf)
+ 
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - March 7th
