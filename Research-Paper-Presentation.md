@@ -17,6 +17,9 @@ Be sure to cover the following points:
 - H. Kwak, et al. What is Twitter, a social network or a news media?. Proc. conference on World wide web (WWW). 2010. [PDF](http://www.eecs.wsu.edu/~assefaw/CptS580-06/papers/2010-www-twitter.pdf)
 - A. Arif, et al. How Information Snowballs: Exploring the Role of Exposure in Online Rumor Propagation. Proc. Conference on Computer Supported Cooperative Work and Social Media (CSCW). 2016. [PDF](http://faculty.washington.edu/kstarbi/Arif_CSCW2016_Snowballs.pdf)
 - C. Castillo, Marcelo Mendoza, and Barbara Poblete. 2011. Information credibility on twitter. Proc. conference on World wide web (WWW). 2011. [PDF](http://ra.ethz.ch/CDstore/www2011/proceedings/p675.pdf)
+- J. Kulshrestha, et al. Characterizing Information Diets of Social Media Users. Proc. International Conference on Web and Social Media (ICWSM). 2015. [PDF](https://www.aaai.org/ocs/index.php/ICWSM/ICWSM15/paper/viewFile/10595/10505)
+- M. Eslami, et al. "I always assumed that I wasn't really that close to [her]": Reasoning about Invisible Algorithms in News Feeds. Proc. Conference on Human Factors in Computing Systems (CHI). 2015. [PDF](http://www-personal.umich.edu/~csandvig/research/Eslami_Algorithms_CHI15.pdf)
+- S. Savage, A. Monroy-Hernandez, and T. Hollerer. Botivist: Calling Volunteers to Action using Online Bots. Proc. CSCW. 2016. [PDF](http://research.microsoft.com/pubs/256068/Botivist_CSCW_2016.pdf)
  
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
