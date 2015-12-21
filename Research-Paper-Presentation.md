@@ -20,7 +20,7 @@ Be sure to cover the following points:
 - J. Kulshrestha, et al. Characterizing Information Diets of Social Media Users. Proc. International Conference on Web and Social Media (ICWSM). 2015. [PDF](https://www.aaai.org/ocs/index.php/ICWSM/ICWSM15/paper/viewFile/10595/10505)
 - M. Eslami, et al. "I always assumed that I wasn't really that close to [her]": Reasoning about Invisible Algorithms in News Feeds. Proc. Conference on Human Factors in Computing Systems (CHI). 2015. [PDF](http://www-personal.umich.edu/~csandvig/research/Eslami_Algorithms_CHI15.pdf)
 - S. Savage, A. Monroy-Hernandez, and T. Hollerer. Botivist: Calling Volunteers to Action using Online Bots. Proc. CSCW. 2016. [PDF](http://research.microsoft.com/pubs/256068/Botivist_CSCW_2016.pdf)
- 
+- J. Cheng, C. Danescu-Niculescu-Mizil, J. Leskovec. Antisocial Behavior in Online Discussion Communities. Proc. ICWSM 2015. [PDF](https://files.clr3.com/papers/2015_trolls.pdf)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - March 7th
