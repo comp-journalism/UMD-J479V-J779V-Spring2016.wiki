@@ -6,24 +6,18 @@
 **Overview**  
 The goal of this assignment is to develop and practice a critical stance towards computational and data journalism. You will select a piece of data journalism from the news media (from a list of pre-approved pieces) and write a ~1000 words critique. 
 
-You will select a data visualization from the news media and write a ~750-1000 word critique including appropriate illustrations or screenshots to make your points.
-
-Need to give them a set of things to think about: use of data, quality of analysis, type of analysis, additional evidence used (reporting, other), other data that might have been brought to bear, the main argument, could it have been told without data, what does the data add, was visualization used effectively, transparency, integrate other forms of evidence, degree of interactivity, degree of statistics used, hypothesis testing, how was computing used (what does computing accomplish here that might not have been possible otherwise?); Consider the approaches outlined by Coddington: which approach does this piece seem to follow? 
-Rubric for assessment
-
-
-
 **Getting Started**  
+You should certainly read all of the assigned reading as well as the recommended reading on computational and data journalism. For instance, [The Rhetoric of Data](http://towcenter.org/the-rhetoric-of-data/) and the [Quartz Guide to Bad Data](https://github.com/Quartz/bad-data-guide) offer a range of issues with data that might give you ideas for critical angles. Critical considerations might include: use of data, quality of analysis, type of analysis, other types of evidence used  beside data (e.g. reporting), other data that might have been brought to bear but which wasn't, the main argument, whether the story could have been told without data, what the data adds to the story, how visualization was used and if it was used effectively to communicate findings, whether there was methodological transparency, whether interactivity was included and to what degree, how statistics (including statistical tests, or hypothesis testing) were used, whether and how computing was used (does computing accomplish something here that might not have been possible otherwise?). You might consider the approaches outlined by Coddington in his paper "Clarifying Journalism’s Quantitative Turn" and consider which approach your piece seems to follow. 
 
-Overall Clarity of Writing (25 pts) (is it easy to follow, accurate) 
-Explanation and Summary of Pi bhece / Story (20 pts) (what was DONE in piece, why, how important / meaningful)
-Diverse Critical Considerations (30 pts) (could include: data, visualization, interactivity, statistics / computing)
-Well-Rationalized Analysis (25 pts) (logical, based on good assumptions)
+Some or all of the factors above (as well as others) may apply to your chosen piece. Your task is to decide what is most important and interesting to include in your critique (you only have 1000 words!). Write your analysis as if you were going to post it to Medium and have other journalists interested in data journalism reading it (in other words, write for your peers). 
+
+You should choose one of the following pieces to serve as the object of your critique.
+-
 
 **Submission**  
 This is an individual assignment and you may NOT work in groups. All work should be your own: if you happen to find other critical analyses of the piece online be sure to cite and do not plagiarize. Any sources cited should be either linked in the text of your write-up or included in a "references" section at the end. 
 
-You will be evaluated based on the clarity of your write-up, your summary and explanation of the piece, whether you include a diverse range of critical considerations, and how you rationalize your analysis using logic and evidence.   
+You will be evaluated based on the clarity of your write-up (easy to follow, accurate), your summary and explanation of the piece (what was done, why, and how important / meaningful the piece is), whether you include a diverse range of critical considerations (e.g. data, visualization, interactivity, statistics, computing, etc.), and how you rationalize your analysis using logic and evidence (citations, links, assumptions, limitations).   
 
 Your should submit your write-up of ~1000 words (excessively short or long write-ups will be penalized). Make sure to include some reflection on the assignment: was there something that was particularly challenging? 
 
