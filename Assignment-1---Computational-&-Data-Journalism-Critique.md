@@ -12,7 +12,6 @@ You should certainly read all of the assigned reading as well as the recommended
 Some or all of the factors above (as well as others) may apply to your chosen piece. Your task is to decide what is most important and interesting to include in your critique (you only have 1000 words!). Write your analysis as if you were going to post it to Medium and have other journalists interested in data journalism reading it (in other words, write for your peers). 
 
 You should choose one of the following pieces to serve as the object of your critique.
--
 
 **Submission**  
 This is an individual assignment and you may NOT work in groups. All work should be your own: if you happen to find other critical analyses of the piece online be sure to cite and do not plagiarize. Any sources cited should be either linked in the text of your write-up or included in a "references" section at the end. 
