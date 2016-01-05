@@ -12,7 +12,7 @@ You should certainly read all of the assigned reading as well as the recommended
 Some or all of the factors above (as well as others) may apply to your chosen piece. Your task is to decide what is most important and interesting to include in your critique (you only have 1000 words!). And keep in mind that you may need to do additional research to understand the piece and how it came together (such as methodology or other companion articles). Write your analysis as if you were going to post it to Medium and have other data journalists reading it (in other words, write for your peers). 
 
 You should choose one of the following pieces to serve as the object of your critique.
-- Eric Roston and Blacki Migliozzi. What's really warming the world? Bloomberg Businessweek. [Link](http://www.bloomberg.com/graphics/2015-whats-warming-the-world/)
+- Eric Roston and Blacki Migliozzi. What's really warming the world? Bloomberg Businessweek. June, 2015. [Link](http://www.bloomberg.com/graphics/2015-whats-warming-the-world/)
 
 **Submission**  
 This is an individual assignment and you may NOT work in groups. All work should be your own: if you happen to find other critical analyses of the piece online be sure to cite and do not plagiarize. Any sources cited should be either linked in the text of your write-up or included in a "references" section at the end. 
