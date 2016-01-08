@@ -16,7 +16,7 @@ Some or all of the factors above (as well as others) may apply to your chosen pi
 You should choose one of the following pieces to serve as the object of your critique.
 - Amanda Cox. Tax Day: Are You Receiving a Marriage Penalty or Bonus? New York Times. April, 2015. [Article](http://www.nytimes.com/interactive/2015/04/16/upshot/marriage-penalty-couples-income.html)
 - Nate Silver. The Best And Worst Airlines, Airports And Flights, Summer 2015 Update. FiveThirtyEight. June, 2015. [Article](http://fivethirtyeight.com/features/the-best-and-worst-airlines-airports-and-flights-summer-2015-update/) | [Interactive](http://projects.fivethirtyeight.com/flights/) | [Methodology](http://fivethirtyeight.com/features/how-we-found-the-fastest-flights/)
-- Jennifer LaFleur, et al. The Opportunity Gap. ProPublica. [News App](http://projects.propublica.org/schools/) | [About](http://www.propublica.org/article/new-data-analysis-at-some-schools-achievement-lags-behind-opportunity) | [Methodology 1](http://www.propublica.org/article/opportunity-gap-methodology) | [Methodology 2](https://www.propublica.org/nerds/item/how-to-edit-52000-stories-at-once) 
+- Jennifer LaFleur, et al. The Opportunity Gap. ProPublica. [Interactive](http://projects.propublica.org/schools/) | [About](http://www.propublica.org/article/new-data-analysis-at-some-schools-achievement-lags-behind-opportunity) | [Methodology 1](http://www.propublica.org/article/opportunity-gap-methodology) | [Methodology 2](https://www.propublica.org/nerds/item/how-to-edit-52000-stories-at-once) 
 - Eric Roston and Blacki Migliozzi. What's really warming the world? Bloomberg Businessweek. June, 2015. [Article](http://www.bloomberg.com/graphics/2015-whats-warming-the-world/)
 
 **Submission**  
