@@ -26,6 +26,7 @@ Be sure to cover the following points:
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - March 7th
+- March 21st
 - March 28th
 - April 11th (slot 1)
 - April 11th (slot 2)
