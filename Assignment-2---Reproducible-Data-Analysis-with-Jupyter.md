@@ -4,7 +4,7 @@
 **Due:** February 29, 2016 (10am, before class begins)  
 
 **Overview**  
-The goal of this assignment is to gain experience using the Jupyter programming environment (including Python, Pandas, and Matplotlib) by undertaking a journalistic data analysis of a large government dataset in a way that would allow for reproducibility by others. In particular you'll be analyzing data from the federal government's [College Scorecard](https://collegescorecard.ed.gov/) (data [here](https://collegescorecard.ed.gov/data/)).
+The goal of this assignment is to gain experience using the Jupyter programming environment (including Python, Pandas, and Matplotlib) by undertaking a journalistic data analysis of a large government dataset in a way that would allow for reproducibility by others. In particular you'll be analyzing data from the federal government's [College Scorecard](https://collegescorecard.ed.gov/).
 
 **Getting Started**  
 You'll first want to have a solid understanding of the in-class tutorials we've done on loading, manipulating, and visualizing data. Additional documentation on Pandas can be found [here](http://pandas.pydata.org/pandas-docs/version/0.17.1/)
