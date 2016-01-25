@@ -12,6 +12,7 @@ You'll first want to have a solid understanding of the in-class tutorials we've 
 You should download the skeleton notebook provided and open it in your your Jupyter environment. The notebook has links to the dataset you'll use, as well as the full data documentation, and the full data dictionary. There are thousands of variables, and you *really* want to go through the full data documentation carefully. You'll need to reference the full data dictionary frequently in order to understand what each of the variables means and how you might parse it. 
 
 **Details**
+
 It's best for you to look directly in the skeleton notebook for instructions and details but a brief overview is given here. Within the notebook there are five questions that you must answer. After each question, add a cell and write code using Python, Pandas, and Matplotlib in order to arrive at the correct solution to the question. Be sure to include comments in your code! Someone else looking at your notebook should be able to follow your code and your logic in solving the question. The more documentation you provide for your method, the better - make it reproducible!  
 
 After the five questions there is a chance for you to come up with your own data-driven insight. Try to think like a journalist: what can you find in the data that could make for a news headline? 
@@ -20,7 +21,7 @@ Then you'll work to "re-create" the first college ranking listed in this [NPR ar
 
 In addition to the notebook which you flesh out, you should work on a written description of your reflections on the assignment (e.g. challenges, difficulties) and the answer to one additional question: Take the ranking you created and think about how you could get the University of Maryland-College Park to rank as highly as possible. Explain how you would go about figuring out the highest ranking that UMD could possibly achieve, giving different sets of weights on the input factors that you used. 
 
-EXTRA CREDIT: For up to 5 extra points (out of 100) on the assignment transform your written explanation of how to optimize UMD's ranking position into code and include that in your Jupyter Notebook.
+*EXTRA CREDIT*: For up to 5 extra points (out of 100) on the assignment transform your written explanation of how to optimize UMD's ranking position into code and include that in your Jupyter Notebook.
 
 **Submission**  
 This is an individual assignment and you may NOT work in groups. All work should be your own. If you find and use code snippets online that is fine, but you should clearly note this and include a comment with a url link to the original source. 
