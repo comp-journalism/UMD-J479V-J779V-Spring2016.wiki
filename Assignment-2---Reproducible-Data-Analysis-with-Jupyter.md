@@ -19,7 +19,7 @@ After the five questions there is a chance for you to come up with your own data
 
 Then you'll work to "re-create" the first college ranking listed in this [NPR article](http://www.npr.org/sections/money/2015/09/18/440973097/obama-wont-rate-colleges-so-we-did). Pay very close attention to the methodology, but also realize that your final ranking won't be *exactly* like the one published (though it should be pretty close). 
 
-In addition to the notebook which you flesh out, you should work on a written description of your reflections on the assignment (e.g. challenges, difficulties) and the answer to one additional question: Take the ranking you created and think about how you could get the University of Maryland-College Park to rank as highly as possible. Explain how you would go about figuring out the highest ranking that UMD could possibly achieve, giving different sets of weights on the input factors that you used. Reflect a bit on the validity of college rankings in general: do you trust the rankings presented in the NPR piece?
+In addition to the notebook which you flesh out, you should work on a written description of your reflections on the assignment (e.g. challenges, difficulties), a description and interpretation of your insight (why is it important?), and the answer to one additional question: Take the ranking you created and think about how you could get the University of Maryland-College Park to rank as highly as possible. Explain how you would go about figuring out the highest ranking that UMD could possibly achieve, giving different sets of weights on the input factors that you used. Reflect a bit on the validity of college rankings in general: do you trust the rankings presented in the NPR piece?
 
 *EXTRA CREDIT*: For up to 5 extra points (out of 100) on the assignment transform your written explanation of how to optimize UMD's ranking position into code and include that in your Jupyter Notebook. What's the highest position UMD could take? 
 
@@ -28,6 +28,6 @@ This is an individual assignment and you may NOT work in groups. All work should
 
 You will be evaluated based on the clarity of your Jupyter notebook (easy to follow, well-commented and structured, adequate documentation for reproducibility), the quality of your written report which should include your interpretation and reflection on the assignment (easy to follow, explains assumptions and editorial decisions, interpretations reflect an understanding of the underlying data, reflections on challenges of assignment), and the Analysis Methods (accurate, bug free, makes use of Pandas / Matplotlib / Python effectively, logical, analysis reflects accuracy and understanding of data). 
 
-Your should submit (1) your write-up of ~500 words (excessively short or long write-ups will be penalized) as a .pdf, and (2) your .ipynb file so that your analysis can be re-run.  
+Your should submit (1) your write-up of ~600 words (excessively short or long write-ups will be penalized) as a .pdf, and (2) your .ipynb file so that your analysis can be re-run.  
 
 Mail the .pdf (filename of ASGN2_\<your lastname\>.pdf) of your write-up, and the .ipynb (filename of ASGN2_\<your lastname\>.ipynb) to Professor Diakopoulos: nad@umd.edu by the due date. 
