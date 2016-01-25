@@ -4,7 +4,7 @@
 **Due:** February 15, 2016 (10am, before class begins)  
 
 **Overview**  
-The goal of this assignment is to develop and practice a critical stance towards computational and data journalism. You will select a piece of data journalism from from a list of provided news pieces and write a ~1000 word critique. 
+The goal of this assignment is to develop and practice a critical stance towards computational and data journalism. You will select a piece of data journalism from a list of provided news articles and write a ~1000 word critique. 
 
 **Getting Started**  
 You should certainly read all of the assigned reading as well as the recommended reading on computational and data journalism. For instance, [The Rhetoric of Data](http://towcenter.org/the-rhetoric-of-data/) and the [Quartz Guide to Bad Data](https://github.com/Quartz/bad-data-guide) offer a range of issues with data that might give you ideas for critical angles. 
