@@ -21,7 +21,7 @@ Then you'll work to "re-create" the first college ranking listed in this [NPR ar
 
 In addition to the notebook which you flesh out, you should work on a written description of your reflections on the assignment (e.g. challenges, difficulties) and the answer to one additional question: Take the ranking you created and think about how you could get the University of Maryland-College Park to rank as highly as possible. Explain how you would go about figuring out the highest ranking that UMD could possibly achieve, giving different sets of weights on the input factors that you used. Reflect a bit on the validity of college rankings in general: do you trust the rankings presented in the NPR piece?
 
-*EXTRA CREDIT*: For up to 5 extra points (out of 100) on the assignment transform your written explanation of how to optimize UMD's ranking position into code and include that in your Jupyter Notebook.
+*EXTRA CREDIT*: For up to 5 extra points (out of 100) on the assignment transform your written explanation of how to optimize UMD's ranking position into code and include that in your Jupyter Notebook. What's the highest position UMD could take? 
 
 **Submission**  
 This is an individual assignment and you may NOT work in groups. All work should be your own. If you find and use code snippets online that is fine, but you should clearly note this and include a comment with a url link to the original source. 
