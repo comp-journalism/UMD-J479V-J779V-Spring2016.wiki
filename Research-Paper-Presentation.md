@@ -27,7 +27,8 @@ Be sure to cover the following points:
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - March 7th
 - March 21st
-- March 28th
+- March 28th 
+* Ramesh Balasekaran, A. Arif, et al. How Information Snowballs: Exploring the Role of Exposure in Online Rumor Propagation. Proc. Conference on Computer Supported Cooperative Work and Social Media (CSCW). 2016. 
 - April 11th (slot 1) 
     * Joohee Choi, S. Savage, A. Monroy-Hernandez, and T. Hollerer. Botivist: Calling Volunteers to Action using Online Bots. Proc. CSCW. 2016. [PDF](http://research.microsoft.com/pubs/256068/Botivist_CSCW_2016.pdf)
 - April 11th (slot 2)
