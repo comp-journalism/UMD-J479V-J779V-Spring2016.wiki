@@ -32,5 +32,5 @@ Be sure to cover the following points:
     * Joohee Choi, S. Savage, A. Monroy-Hernandez, and T. Hollerer. Botivist: Calling Volunteers to Action using Online Bots. Proc. CSCW. 2016. [PDF](http://research.microsoft.com/pubs/256068/Botivist_CSCW_2016.pdf)
 - April 11th (slot 2)
 - April 11th (slot 3)
-- April 18th
+- April 18th * Gavish Gulati, H. Kwak, et al. What is Twitter, a social network or a news media?. Proc. conference on World wide web (WWW). 2010.
 - April 25th
