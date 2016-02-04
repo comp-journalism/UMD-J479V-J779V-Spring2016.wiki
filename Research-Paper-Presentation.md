@@ -31,6 +31,7 @@ Be sure to cover the following points:
 - April 11th (slot 1) 
     * Joohee Choi, S. Savage, A. Monroy-Hernandez, and T. Hollerer. Botivist: Calling Volunteers to Action using Online Bots. Proc. CSCW. 2016. [PDF](http://research.microsoft.com/pubs/256068/Botivist_CSCW_2016.pdf)
 - April 11th (slot 2)
+    * Shivika Khare C. Klimar-Silver et al. Location, Location, Location: The Impact of Geolocation on Web Search Personalization. Proc.  Internet Measurement Conference (IMC). 2015. [PDF](http://www.ccs.neu.edu/home/amislove/publications/Geolocation-IMC.pdf)
 - April 11th (slot 3)
 - April 18th * Gavish Gulati, H. Kwak, et al. What is Twitter, a social network or a news media?. Proc. conference on World wide web (WWW). 2010.
 - April 25th
