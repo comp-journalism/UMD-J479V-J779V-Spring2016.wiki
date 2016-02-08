@@ -35,4 +35,5 @@ Be sure to cover the following points:
 - April 11th (slot 3)
     * Karthik Abinav:  C. Castillo, Marcelo Mendoza, and Barbara Poblete. 2011. Information credibility on twitter. Proc. conference on World wide web (WWW). 2011
 - April 18th * Gavish Gulati, H. Kwak, et al. What is Twitter, a social network or a news media?. Proc. conference on World wide web (WWW). 2010.
-- April 25th * Soheil Ehsani, N. Hassan, C. Li, and M. Tremayne. Detecting Check-worthy Factual Claims in Presidential Debates. Proc. International on Conference on Information and Knowledge Management (CIKM). 2015. [PDF](http://ranger.uta.edu/~cli/pubs/2015/claimbuster-cikm15-hassan.pdf)
+- April 25th
+* Soheil Ehsani, N. Hassan, C. Li, and M. Tremayne. Detecting Check-worthy Factual Claims in Presidential Debates. Proc. International on Conference on Information and Knowledge Management (CIKM). 2015. [PDF](http://ranger.uta.edu/~cli/pubs/2015/claimbuster-cikm15-hassan.pdf)
