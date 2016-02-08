@@ -27,13 +27,15 @@ Be sure to cover the following points:
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - March 7th
 - March 21st
-- March 28th * Ramesh Balasekaran, A. Arif, et al. How Information Snowballs: Exploring the Role of Exposure in Online Rumor Propagation. Proc. Conference on Computer Supported Cooperative Work and Social Media (CSCW). 2016. 
+- March 28th
+    * Ramesh Balasekaran, A. Arif, et al. How Information Snowballs: Exploring the Role of Exposure in Online Rumor Propagation. Proc. Conference on Computer Supported Cooperative Work and Social Media (CSCW). 2016. 
 - April 11th (slot 1) 
     * Joohee Choi, S. Savage, A. Monroy-Hernandez, and T. Hollerer. Botivist: Calling Volunteers to Action using Online Bots. Proc. CSCW. 2016. [PDF](http://research.microsoft.com/pubs/256068/Botivist_CSCW_2016.pdf)
 - April 11th (slot 2)
     * Shivika Khare C. Klimar-Silver et al. Location, Location, Location: The Impact of Geolocation on Web Search Personalization. Proc.  Internet Measurement Conference (IMC). 2015. [PDF](http://www.ccs.neu.edu/home/amislove/publications/Geolocation-IMC.pdf)
 - April 11th (slot 3)
     * Karthik Abinav:  C. Castillo, Marcelo Mendoza, and Barbara Poblete. 2011. Information credibility on twitter. Proc. conference on World wide web (WWW). 2011
-- April 18th * Gavish Gulati, H. Kwak, et al. What is Twitter, a social network or a news media?. Proc. conference on World wide web (WWW). 2010.
+- April 18th
+    * Gavish Gulati, H. Kwak, et al. What is Twitter, a social network or a news media?. Proc. conference on World wide web (WWW). 2010.
 - April 25th
-* Soheil Ehsani, N. Hassan, C. Li, and M. Tremayne. Detecting Check-worthy Factual Claims in Presidential Debates. Proc. International on Conference on Information and Knowledge Management (CIKM). 2015. [PDF](http://ranger.uta.edu/~cli/pubs/2015/claimbuster-cikm15-hassan.pdf)
+    * Soheil Ehsani, N. Hassan, C. Li, and M. Tremayne. Detecting Check-worthy Factual Claims in Presidential Debates. Proc. International on Conference on Information and Knowledge Management (CIKM). 2015. [PDF](http://ranger.uta.edu/~cli/pubs/2015/claimbuster-cikm15-hassan.pdf)
