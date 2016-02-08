@@ -27,6 +27,7 @@ Be sure to cover the following points:
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - March 7th
 - March 21st
+       Deon Crasto - M. Broussard. Artificial Intelligence for Investigative Reporting: Using an Expert System to Enhance Journalists’ Ability to Discover Original Public Affairs Stories. Digital Journalism. 2014
 - March 28th
     * Ramesh Balasekaran, A. Arif, et al. How Information Snowballs: Exploring the Role of Exposure in Online Rumor Propagation. Proc. Conference on Computer Supported Cooperative Work and Social Media (CSCW). 2016. 
 - April 11th (slot 1) 
