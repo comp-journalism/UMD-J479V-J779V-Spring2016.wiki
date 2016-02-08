@@ -26,6 +26,7 @@ Be sure to cover the following points:
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - March 7th
+    * Jacob Ørmen. Googling the news: Opportunities and challenges in studying news events through Google Search. Digital Journalism. Article
 - March 21st
     * Deon Crasto - M. Broussard. Artificial Intelligence for Investigative Reporting: Using an Expert System to Enhance Journalists’ Ability to Discover Original Public Affairs Stories. Digital Journalism. 2014
 - March 28th
