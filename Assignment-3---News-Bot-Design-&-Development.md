@@ -16,7 +16,7 @@ Here's an overview of the design space, though you should feel free to step outs
 <img src="https://github.com/comp-journalism/UMD-J479V-J779V-Spring2016/blob/master/Asgn3/newsbot-design.png" width = "600" >
 
 **Implementation**  
-As you consider what bot you want to implement, you should think about the feasibility of the implementation, including:
+As you consider what bot you want to create, you should think about the feasibility of the implementation, including:
 - Will your bot hit any rate limits: https://dev.twitter.com/rest/public/rate-limiting
 - Will your bot run afoul of the Twitter automation guidelines: https://support.twitter.com/articles/76915 (e.g. please make sure you are not spamming other users on Twitter!)
 - Will your bot run in a reasonable amount of time
