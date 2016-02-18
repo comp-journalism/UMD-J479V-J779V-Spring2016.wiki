@@ -15,23 +15,25 @@ Here's an overview of the design space, though you should feel free to step outs
 
 ![diagram](https://github.com/comp-journalism/UMD-J479V-J779V-Spring2016/blob/master/Asgn3/newsbot-design.png)
 
+
+**Implementation**
 As you consider what bot you want to implement, you should think about the feasibility of the implementation, including:
 - Will your bot hit any rate limits: https://dev.twitter.com/rest/public/rate-limiting
 - Will your bot run afoul of the Twitter automation guidelines: https://support.twitter.com/articles/76915 (e.g. please make sure you are not spamming other users on Twitter!)
 - Will your bot run in a reasonable amount of time
 - Will your bot have access to the inputs that it needs
 
-**Implementation**
-Review the Tweepy
+You will find it helpful as you consider feasibility to review the Tweepy tutorial to refresh your memory of basic Twitter capabilities for e.g. tweeting, searching, or looking at trends. 
+
+To get started with the implementation download the skeleton Jupyter Notebook for the assignment which includes functions that will greatly simplify your development. You can flesh out the editorial logic of your bot by filling in code in the sections marked as "TODO" in that skeleton notebook. 
 
 **Transparency**
-
-As part of the write-up described below you should describe what information you can make transparent about how your bot functions. The goal of journalistic transparency is to develop trust with the public by providing information that allows them to assess the validity and reliability of the journalism. For a range of dimensions you can consider to make transparent about your bot please consult this blog post on a [Standard for Algorithmic Transparency in the Media](http://towcenter.org/towards-a-standard-for-algorithmic-transparency-in-the-media/)
+As part of the write-up explained below you should describe what information you can make transparent about how your bot functions. The goal of journalistic transparency is to develop trust with the public by providing information that allows them to assess the validity and reliability of the journalism. For a range of dimensions you can consider to make transparent about your bot please consult this blog post on a [Standard for Algorithmic Transparency in the Media](http://towcenter.org/towards-a-standard-for-algorithmic-transparency-in-the-media/). 
 
 **Submission**  
 This is an individual assignment and you may NOT work in groups. All work should be your own. If you find and use code snippets online that is fine, but you should clearly note this and include a comment with a url link to the original source. 
 
-Your deliverables for the assignment include the .ipynb file which will run the bot, and a written report. The report should describe the the editorial intent of the bot and the steps that the bot takes in transforming its inputs to outputs. What do you hope the bot will accomplish given they way you’ve designed it? What are alternatives to the design that you’ve considered? Your report should also describe what you can / should make transparent about the bot and the way it works, what the public should know about how your bot so that they can trust it, and it should describe relevant information with rationale of why you think the disclosure of that information is pertinent.
+Your deliverables for the assignment include the .ipynb file which will run the bot, and a written report. The report should describe the the editorial intent of the bot and the steps that the bot takes in transforming its inputs to outputs. What do you hope the bot will accomplish given they way you’ve designed it? What are alternatives to the design that you’ve considered? Your report should also describe what you can / should make transparent about the bot and the way it works, what the public should know about your bot so that they can trust it, and it should describe relevant information with rationale of why you think the disclosure of that information is pertinent.
 
 You will be evaluated based on your Jupyter notebook (clear and easy to follow, well-commented and structured, adequate documentation), the written report (clear and easy to follow, describes motivation and intended goals and outputs of bot, reflections on challenges of assignment, explores a comprehensive range of types of transparency information, argues why some info is or is not disclosed), the newsworthiness of the bot (is it goal-oriented, does it address a real news or information need, does it have public interest value), and the functionality of the bot (does it work, does it use computing in a non-superficial way). 
 
