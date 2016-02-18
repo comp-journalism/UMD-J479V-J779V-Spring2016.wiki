@@ -9,7 +9,9 @@ In this assignment you will design and develop a News Bot for Twitter. The goal 
 **Design**  
 For some inspiration you might start by [reading about the development](https://source.opennews.org/en-US/learning/automating-transparency/) of the [@CongressEdits](https://twitter.com/congressedits) bot. You can also review the [News Bots paper](http://www.nickdiakopoulos.com/wp-content/uploads/2011/07/newsbots_final.pdf) by Lokot & Diakopoulos for design ideas. And you can peruse a [news bots list](https://twitter.com/ndiakopoulos/lists/news-bots) to give you a sense of what's been done before. 
 
-Initially you should brainstorm some options for bots by considering the dimensions of inputs, outputs, algorithms, and intents. Think about what inputs the bot might have (where would you get that data?), what the outputs would be, whether it will be an interactive bot (will it respond to others?), and overall what it should *do* and why. Here's an overview of the design space, though you should feel free to step outside this to accommodate new ideas:
+Initially you should brainstorm some options for bots by considering the dimensions of inputs, outputs, algorithms, and intents. Think about what inputs the bot might have (where would you get that data?), what the outputs would be, whether it will be an interactive bot (will it respond to others?), and overall what it should *do* and why. 
+
+Here's an overview of the design space, though you should feel free to step outside this framework to accommodate new ideas you may have:
 
 ![diagram](https://github.com/comp-journalism/UMD-J479V-J779V-Spring2016/blob/master/Asgn3/newsbot-design.png)
 
