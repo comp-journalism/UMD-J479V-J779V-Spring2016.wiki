@@ -22,9 +22,10 @@ As you consider what bot you want to implement, you should think about the feasi
 - Will your bot have access to the inputs that it needs
 
 **Implementation**
-
+Review the Tweepy
 
 **Transparency**
+As part of the write-up described below you should describe what information you can make transparent about how your bot functions. The goal of journalistic transparency is to develop trust with the public by providing information that allows them to assess the validity and reliability of the journalism. For a range of dimensions you can consider to make transparent about your bot please consult this blog post on a [Standard for Algorithmic Transparency in the Media](http://towcenter.org/towards-a-standard-for-algorithmic-transparency-in-the-media/)
 
 **Submission**  
 This is an individual assignment and you may NOT work in groups. All work should be your own. If you find and use code snippets online that is fine, but you should clearly note this and include a comment with a url link to the original source. 
