@@ -22,7 +22,7 @@ As you consider what bot you want to create, you should think about the feasibil
 - Will your bot run in a reasonable amount of time
 - Will your bot have access to the inputs/data that it needs
 
-You will find it helpful as you consider feasibility to review the Tweepy tutorial to refresh your memory of basic Twitter capabilities for e.g. tweeting, searching, or looking at trends. You should also review that tutorial for details on how to create a twitter account, app, and get the necessary keys and tokens to be able to make your bot programmatically tweet. 
+You will find it helpful as you consider feasibility to review the [Tweepy tutorial](https://github.com/comp-journalism/UMD-J479V-J779V-Spring2016/blob/master/Weekly/Week_5/Tweepy-skeleton.ipynb) to refresh your memory of basic Twitter capabilities for e.g. tweeting, searching, or looking at trends. You should also review that tutorial for details on how to create a twitter account, app, and get the necessary keys and tokens to be able to make your bot programmatically tweet. 
 
 To get started with the implementation download the skeleton Jupyter Notebook for the assignment which includes functions that will greatly simplify your development. You can flesh out the editorial logic of your bot by filling in code in the sections marked as "TODO" in that skeleton notebook. 
 
