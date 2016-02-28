@@ -30,7 +30,7 @@ To get started with the implementation download the skeleton Jupyter Notebook fo
 As part of the write-up explained below you should describe what information you can make transparent about how your bot functions. The goal of journalistic transparency is to develop trust with the public by providing information that allows them to assess the validity and reliability of the journalism. 
 
 For an articulation of dimensions you can consider making transparent about your bot please use this article as a guide:
-- [Standard for Algorithmic Transparency in the Media](http://towcenter.org/towards-a-standard-for-algorithmic-transparency-in-the-media/). 
+- [Towards a Standard for Algorithmic Transparency in the Media](http://towcenter.org/towards-a-standard-for-algorithmic-transparency-in-the-media/). 
 
 **Submission**  
 This is an individual assignment and you may NOT work in groups. All work should be your own. If you find and use code snippets online that is fine, but you should clearly note this and include a comment with a url link to the original source. 
