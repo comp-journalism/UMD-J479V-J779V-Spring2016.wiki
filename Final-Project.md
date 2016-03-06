@@ -8,10 +8,19 @@ Note: Deadlines are at 10am on the day listed
 * 5/13/16 Final Project Report DUE (email to nad@umd.edu)
 
 # Project Description
-Your final data visualization project should show that you have integrated the knowledge you acquire in this class and are able to apply it in the design and implementation of a data visualization story package. 
+Your final project should show how you have integrated the knowledge you acquire in this class and are able to apply it to an algorithmic accountability investigation in the interest of finding a news story. The outcome of the project should be a set of code, analysis, and other research that leads to a written piece of journalism. 
 
-You’ll do this project in teams of 2 or possibly 3 people. If you work in a group of three people please note that your project will be expected to reflect an additional person’s time and effort. 
+You’ll do this project in with a partner which will be assigned (details below). 
 
+The context of the project relates to investigating search engine autosuggestions. Autosuggestions are important since they bias online search attention by making it more likely for people to search for some things instead of other things. They could also lead to unintended consequences like defamation, for instance. For a few ideas relating to investigations of autosuggestions see [here](http://www.slate.com/articles/technology/future_tense/2013/08/words_banned_from_bing_and_google_s_autocomplete_algorithms.html) and [here](http://towcenter.org/algorithmic-defamation-the-case-of-the-shameless-autocomplete/).
+
+Your first task will be to brainstorm some angles to take on this. Think about why autosuggestions might be important to different stakeholders: politicians, celebrities, teachers, law enforcement agents, or almost any other group. Some things to consider: accuracy, bias, laws / social norm violations, censorship. If different groups or categories of people search for the same thing in different ways how might that shape what is suggested to them? Do people in different parts of the world or in different languages see different autocompletions? And how does any of this compare over time, or across different internet providers like Google and Bing? There are *many* angles you can pursue with this so you're encouraged to think broadly and then narrow it down when you feel confident there's something worthy of pursuit. 
+
+Then you'll collect auto
+
+Are there any laws
+
+ 
 To start, you’ll need to find a dataset or datasets that are interesting and which you think will provide a fertile bed for an interesting or even newsworthy visualization-based story. Finding data can be very time consuming, so please start on this as soon as possible (you might start with https://app.enigma.io/search, http://data.gov, or any of the sources linked in [this article](https://infoactive.co/data-design/ch06.html); there are many sources of data online that you might find or collect. The data can be national or local, or something else entirely, but try to find something that might have some news value or interest. The data you find may need to be cleaned and wrangled into a shape before you can really start working with it; you might want to [read up](https://infoactive.co/data-design/ch07.html) [more](https://infoactive.co/data-design/ch08.html) on data wrangling or review the lecture slides on data again. Once you’ve settled on a dataset that you find interesting you should spend some time understanding the variables in that dataset. Each dataset is different and some of them have special terminology that you may need to research in order to understand. What do the variables mean? How were they measured or collected? You need to fully understand your dataset before you can build a presentation to help other people understand it easily.  
 
 Then you’ll do some exploratory visualization (you’ll also practice this with Tableau in assignment #2) to find some potential angles or interesting observations about the data. You can begin to sketch out ideas for how you want to present the data and visualization as part of a broader story. You will design visualizations, mappings, colors, interactions, and an information layout that ties everything together. What’s the story that you want to tell with this data? How can you help end users experience that story and understand what you’re communicating? Depending on the data types in your data set will you use charts, timelines, maps, network diagrams, or something else entirely?
@@ -19,7 +28,7 @@ Then you’ll do some exploratory visualization (you’ll also practice this wit
 Finally you’ll implement your designs in HTML, CSS, and javascript. We’ve been learning D3 in the course however this using D3 in the final is not mandatory. If there are other tools that help you tell your story more effectively with visualization you are welcome to use them. 
 
 **Project Team**   
-You will be assigned a partner to work with on the final project. This is done so as to ensure that the team has a balance of journalistic and computing skills. Please contact your partner ASAP to set up a time to meet. Here are the partners:
+You will be assigned a partner to work with on the final project. This is done so as to ensure that the team has a balance of journalistic and computing skills. Please contact your partner ASAP to set up a time to meet. Here are the partners with contact information.
 
 **Project Proposal**  
 Your project proposal will succinctly describe (~500 words) what you intend to investigate and why it is an interesting and potentially newsworthy endeavor. In order to write an effective proposal you need to convince yourself "there's a there, there" -- that is, there's something newsworthy to dig into. Thus for the proposal you should have already spent time doing research, collecting preliminary data, and doing some exploratory analysis of that data. 
