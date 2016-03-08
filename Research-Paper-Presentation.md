@@ -28,9 +28,9 @@ Be sure to cover the following points:
 - March 7th
     * Jacob Ørmen. Googling the news: Opportunities and challenges in studying news events through Google Search. Digital Journalism.
 - March 21st
-    * Deon Crasto - M. Broussard. Artificial Intelligence for Investigative Reporting: Using an Expert System to Enhance Journalists’ Ability to Discover Original Public Affairs Stories. Digital Journalism. 2014
+    * Ramesh Balasekaran, A. Arif, et al. How Information Snowballs: Exploring the Role of Exposure in Online Rumor Propagation. Proc. Conference on Computer Supported Cooperative Work and Social Media (CSCW). 2016.
 - March 28th
-    * Ramesh Balasekaran, A. Arif, et al. How Information Snowballs: Exploring the Role of Exposure in Online Rumor Propagation. Proc. Conference on Computer Supported Cooperative Work and Social Media (CSCW). 2016. 
+    * Deon Crasto - M. Broussard. Artificial Intelligence for Investigative Reporting: Using an Expert System to Enhance Journalists’ Ability to Discover Original Public Affairs Stories. Digital Journalism. 2014     
 - April 11th (slot 1) 
     * Joohee Choi, S. Savage, A. Monroy-Hernandez, and T. Hollerer. Botivist: Calling Volunteers to Action using Online Bots. Proc. CSCW. 2016. [PDF](http://research.microsoft.com/pubs/256068/Botivist_CSCW_2016.pdf)
 - April 11th (slot 2)
